@@ -1,0 +1,6 @@
+path: D:/Computer Vision/Learn Computer Vision in 30 Days (Computer vision engineer)/12) Image Segmentation with YOLOv8/data
+train: images/train
+val: images/val
+
+nc: 1
+names: ['human']

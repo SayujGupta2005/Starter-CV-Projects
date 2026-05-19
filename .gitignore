@@ -1,0 +1,58 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*$py.class
+*.so
+*.egg
+*.egg-info/
+build/
+dist/
+.eggs/
+.python-version
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# IDE/editor settings
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# Data, model weights, outputs, logs
+data/
+datasets/
+output/
+outputs/
+results/
+logs/
+runs/
+checkpoints/
+models/
+weights/
+*.h5
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.tflite
+
+# Cache and temp files
+.pytest_cache/
+.mypy_cache/
+.cache/
+*.tmp
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+9) AWS Rekognition Tutorial/credentials2.py
+credentials*.py
+*.credential*

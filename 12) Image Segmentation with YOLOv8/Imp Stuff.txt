@@ -1,0 +1,6 @@
+We are gonna segment human from background by training with normal image and it's binary mark
+
+To create binary masks and annotate yourself, we can use CVAT.ai
+
+Masks are no really needed for actual training in image segmentation, we'll just use them initially to create polygon labels
+used for training
